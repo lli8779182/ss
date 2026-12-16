@@ -16,8 +16,8 @@
    "name": "Leospring直播",
    "type": 3,
    "api": "./py/leospring_zhibo.py",
-   "searchable": 1,
-   "quickSearch": 1,
+   "searchable": 0,
+   "quickSearch": 0,
    "filterable": 1
   },
    {
