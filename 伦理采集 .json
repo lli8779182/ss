@@ -4,7 +4,7 @@
       "key": "央视PY",
       "name": "丨央视丨",
       "type": 3,
-      "api": "./py/央视高清.py",
+      "api": "./py9/央视高清.py",
       "searchable": 0,
       "changeable": 1,
       "quickSearch": 0,
@@ -244,7 +244,7 @@
       "quickSearch": 1,
       "searchable": 1,
       "type": 3
-    }
+    },
  {
       "key": "yzzyCMS",
       "name": "👭优质资源👭",
