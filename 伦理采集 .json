@@ -43,6 +43,15 @@
    "quickSearch": 1,
    "filterable": 1
   },
+     {
+      "key": "有料.py",
+      "name": "有料",
+      "api": "./18/有料.py",
+      "filterable": 1,
+      "quickSearch": 1,
+      "searchable": 1,
+      "type": 3
+    },
  {
       "key": "ptt影院.py",
       "name": "💥ptt影院💥",
