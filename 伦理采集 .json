@@ -210,7 +210,12 @@
       "searchable": 1,
       "quickSearch": 1
     },
-   
+     {
+      "key": "高端视频",
+      "name": "🐬高端视频.py",
+      "type": 3,
+      "api": "./py/高端视频.py"
+    },
 
     {
       "key": "51吃瓜 (1).py",
