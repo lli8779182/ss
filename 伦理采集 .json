@@ -20,7 +20,12 @@
    "quickSearch": 1,
    "filterable": 1
   },
-   
+   {
+      "key": "stripchat",
+      "name": "🐬stripchat直播.py",
+      "type": 3,
+      "api": "./py/stripchat.py"
+    },  
  
  {
       "key": "Pandalive",
