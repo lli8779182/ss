@@ -101,7 +101,7 @@ class Spider(BaseSpider):
     }
 
     DOMAIN_POOL = [
-        "https://animal.qnzaaoazl.cc/",
+        "https://blw66.com/",
 "https://d9altmxkp5q0i.cloudfront.net/",
 "https://agree.pifzwttj.cc/",
         "https://cabin.pifzwttj.cc/",
